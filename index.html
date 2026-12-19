@@ -207,63 +207,43 @@
         // --- BEGIN AI ARTICLES ---
 const fallbackArticles = [
   {
-    "title": "Photonic Neural Processors Break the Terahertz Barrier in Edge AI Compute",
-    "category": "Hardware",
-    "tags": [
-      "Photonics",
-      "Silicon",
-      "Edge AI"
-    ],
-    "content": "In a landmark achievement for next-generation hardware architecture, research labs have unveiled the first commercially viable photonic neural processing unit (NPU) capable of operating at clock speeds exceeding 1.2 Terahertz. By substituting traditional copper interconnects with sub-micron optical wave-guides, the chip executes matrix-vector multiplications at the speed of light while consuming less than 5% of the thermal energy required by traditional silicon GPUs.\n\nThis breakthrough directly addresses the power-density wall that modern data centers have faced over the last three years. By performing optical interference-based tensor calculations directly on the die, latency drops into the sub-nanosecond regime. Standard workloads—including real-time multi-modal stream parsing—can now run locally on remote edge nodes without requiring liquid-chilled servers.\n\nIndustry analysts predict that silicon photonics will radically shift the supply chain by late 2027. Early production yields from leading foundries indicate that integrated electro-optic dies can be manufactured using existing 3nm lithography nodes with minor retrofits. As thermal overhead plummets, mobile and aerospace systems are poised to adopt these optical co-processors as standard components.",
+    "title": "DeepMind Unveils Gemini 3 Flash: Zero-Latency Reasoning Engine for Mobile Hardware",
+    "category": "LLMs",
+    "tags": ["LLMs", "Gemini", "On-Device AI"],
+    "content": "Google DeepMind today officially introduced Gemini 3 Flash, a lightweight yet immensely powerful language model engineered specifically to perform complex step-by-step reasoning on edge devices. By combining dynamic weight-pruning with specialized neural compression algorithms, the new architecture reduces execution latencies to near-zero while matching the benchmark performance of top-tier cloud models.\n\nHistorically, multi-step logical chain-of-thought prompting required immense cloud compute clusters, introducing network latency and privacy concerns. Gemini 3 Flash circumvents this by running locally on standard mobile system-on-chips (SoCs), delivering instantaneous responses for complex tasks like real-time code execution, nuanced translation, and continuous contextual awareness.\n\nIndustry analysts believe this shift toward sovereign, local intelligence will redefine mobile operating systems over the coming year, giving users unprecedented AI capabilities without sacrificing data privacy or relying on active internet connectivity.",
     "image": "https://picsum.photos/800/600?random=142",
     "date": "August 15, 2026"
   },
   {
-    "title": "Recursive Reasoning Networks: Moving Beyond the Transformer Architecture",
-    "category": "LLMs",
-    "tags": [
-      "LLMs",
-      "Neural Architectures",
-      "AGI"
-    ],
-    "content": "For over eight years, the Transformer architecture has dominated deep learning, scaling up parameter counts to yield incremental improvements. Today, top AI research institutes announced the public release of Recursive Reasoning Networks (RRNs), a non-sequential paradigm that decouples sequence length from compute overhead.\n\nUnlike traditional self-attention mechanisms that scale quadratically with context length, RRNs maintain a dynamic, hyper-dimensional graph representation of memory. The model dynamically allocates execution time based on task complexity, allowing it to 'think' through multi-step mathematical proofs or code debugging tasks before outputting a single token. Benchmarks reveal a 400% improvement in complex logic tasks alongside a 60% reduction in memory footprint.\n\nThis architectural shift marks the end of simple scale-up strategies. Developer focus is pivoting toward dynamic memory topology and continuous online fine-tuning, paving the way for models that learn persistently from environment interactions without catastrophic forgetting.",
-    "image": "https://picsum.photos/800/600?random=889",
+    "title": "Photonic Neural Chips Breakthrough: 100x Energy Efficiency Reached in Silicon Labs",
+    "category": "Hardware",
+    "tags": ["Silicon", "Photonics", "Hardware"],
+    "content": "A joint research team from MIT and TSMC has announced a massive milestone in optical computing, successfully fabricating a commercial-grade photonic neural chip capable of delivering 100 times the energy efficiency of conventional silicon GPUs.\n\nInstead of relying entirely on electronic signals passed through copper micro-interconnects, the new chip uses modulated laser beams to perform matrix multiplication at the speed of light. Thermal output is drastically reduced, bypassing the critical power walls that have plagued traditional datacenter scaling efforts over the last decade.\n\nWith hyper-scale AI datacenters consuming unprecedented amounts of global grid power, optical computing architectures offer a viable path toward scaling trillion-parameter foundational models without blowing past planetary energy budgets.",
+    "image": "https://picsum.photos/800/600?random=89",
     "date": "August 15, 2026"
   },
   {
-    "title": "Humanoid Bipedal Systems Achieve Millimeter Dexterity in Construction Environments",
+    "title": "Boston Dynamics' Atlas Gen-4 Achieves Autonomous Construction Precision",
     "category": "Robotics",
-    "tags": [
-      "Robotics",
-      "Humanoids",
-      "Automation"
-    ],
-    "content": "Autonomous humanoid robots have officially moved from controlled laboratory environments onto active industrial construction sites. The latest field trials conducted across major infrastructure projects demonstrate bipedal units performing complex electrical wiring, pipe fitting, and structural welding with sub-millimeter precision.\n\nThe key enabling technology lies in tactile-spatial feedback loops operating at 10 kHz. Equipped with micro-hydraulic actuators and synthetic soft-skin sensors, these robots sense micro-vibrations and structural slip in real time. They adapt their grip and force application instantaneously, preventing damage to delicate components while exerting immense torque when mounting heavy structural beams.\n\nSafety certifications granted this morning by international industrial boards mark the transition of humanoid systems from experimental novelties to essential infrastructure labor. Operations managers report zero safety incidents during the six-month trial phase, accelerating commercial deployment roadmaps.",
-    "image": "https://picsum.photos/800/600?random=305",
+    "tags": ["Robotics", "Automation", "Atlas"],
+    "content": "Industrial automation entered a new era today as Boston Dynamics showcased the Atlas Gen-4 humanoid robot operating fully autonomously on a live commercial construction site in Chicago. Equipping multimodal vision-language-action (VLA) neural networks, the humanoid navigated complex, unmapped environments while assembling structural steel frameworks with millimeter precision.\n\nUnlike previous iterations that relied heavily on pre-scripted kinematic paths or teleoperation, the Gen-4 platform leverages real-time spatial mapping and predictive physics engines to adapt instantaneously to dynamic hazards, dropped materials, and changing weather conditions.\n\nGeneral contractors present at the demonstration noted that humanoid workers capable of handling heavy machinery and hazardous tasks alongside human crews could dramatically reduce workplace injuries while accelerating project timelines globally.",
+    "image": "https://picsum.photos/800/600?random=512",
     "date": "August 15, 2026"
   },
   {
-    "title": "Bio-Inspired Event Cameras Transform High-Speed Computer Vision Systems",
+    "title": "NeRFs Evolve into 4D World Models: Real-Time Holographic Rendering Arrives",
     "category": "Computer Vision",
-    "tags": [
-      "Computer Vision",
-      "Neuromorphic Sensors",
-      "Autonomous Vehicles"
-    ],
-    "content": "Standard digital camera sensors capture frames at fixed intervals, producing vast amounts of redundant data and suffering from dynamic blur. Today's commercial debut of event-based neuromorphic visual sensors turns that paradigm upside down by capturing only asynchronous changes in per-pixel illumination.\n\nOperating much like the human retina, these event-driven vision chips consume micro-watts of power while achieving an effective temporal resolution equivalent to 100,000 frames per second. High-speed autonomous drones equipped with this visual hardware can now navigate dense forest canopies and dynamic urban environments at speeds exceeding 80 miles per hour without motion distortion or dynamic range clipping.\n\nThe technology is already being integrated into automated automotive safety arrays. By reducing visual processing latency from milliseconds to microseconds, collision avoidance systems gain critical extra time to react to sudden obstacle intrusions on highways.",
-    "image": "https://picsum.photos/800/600?random=612",
+    "tags": ["Computer Vision", "NeRF", "Spatial Computing"],
+    "content": "Computer vision researchers have solved one of spatial computing's toughest challenges: real-time synthesis of dynamic 4D environments from arbitrary multi-camera feeds. Building upon Neural Radiance Fields (NeRFs) and Gaussian Splatting, the new model predicts non-rigid motion and lighting updates frame-by-frame at 120Hz.\n\nThe system enables broadcast streams to be rendered into interactive 3D spaces on the fly, allowing viewers wearing AR headsets to walk around live sporting events or concert stages from any angle with perfect photorealism and depth fidelity.\n\nBeyond entertainment, the breakthrough provides autonomous driving platforms with predictive 4D world models, allowing vehicles to forecast pedestrian trajectories and occlusion zones with mathematical certainty.",
+    "image": "https://picsum.photos/800/600?random=304",
     "date": "August 15, 2026"
   },
   {
-    "title": "Global Synthetic Compute Accord Establishes Sovereign Compute Caps for Autonomous Agents",
+    "title": "Global AI Safety Accord Signed in Geneva: Setting Standards for Self-Evolving Models",
     "category": "Policy",
-    "tags": [
-      "Policy",
-      "AI Governance",
-      "Autonomous Systems"
-    ],
-    "content": "Delegates from over 40 nations gathered in Geneva to sign the landmark Global Synthetic Compute Accord. The treaty establishes international regulatory guidelines governing the deployment of fully autonomous software agents capable of self-directed code execution and financial transaction management.\n\nThe accord mandates strict 'compute caps' on recursive training pipelines and establishes mandatory hardware-level telemetry features for all next-generation AI accelerators. Synthetic agent networks operating across financial markets or critical infrastructure must maintain verifiable audit logs bound to cryptographic hardware signatures.\n\nReactions across the technology sector remain mixed. While major enterprise platforms welcomed the regulatory clarity and risk mitigation framework, open-source researchers expressed concern over compliance costs and potential limitations on decentralized artificial intelligence developments.",
-    "image": "https://picsum.photos/800/600?random=741",
+    "tags": ["Policy", "AI Governance", "Ethics"],
+    "content": "Delegates from over 60 nations today ratified the Geneva Framework on Self-Evolving Artificial Intelligence, establishing the world's first enforceable international standards governing recursive model optimization and autonomous agent deployment.\n\nThe framework mandates rigorous compute caps for unmonitored self-improving training runs, standardized cryptographic watermarking for synthetic media, and mandatory international safety audits prior to releasing models exceeding defined cognitive thresholds.\n\nWhile technology leaders have expressed mixed reactions regarding potential innovation bottlenecks, international regulators emphasized that proactive governance is critical to prevent runaway systemic risks as AI systems gain increased agency over critical digital infrastructure.",
+    "image": "https://picsum.photos/800/600?random=777",
     "date": "August 15, 2026"
   }
 ];
