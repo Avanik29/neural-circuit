@@ -207,63 +207,43 @@
         // --- BEGIN AI ARTICLES ---
 const fallbackArticles = [
   {
-    "title": "Beyond Attention: Next-Gen Transformer Architectures Cut LLM Memory Footprint by 70%",
-    "category": "LLMs",
-    "tags": [
-      "LLMs",
-      "Transformers",
-      "Efficiency"
-    ],
-    "content": "Researchers have unveiled a novel hybrid architecture that replaces standard multi-head self-attention mechanisms with continuous state-space linear layers, drastically reducing the computational and memory demands of large language models.\n\nHistorically, the quadratic complexity of standard attention mechanisms served as the primary bottleneck for scaling context lengths beyond a few hundred thousand tokens. This breakthrough allows models to maintain infinite context windows on consumer-grade hardware while executing inference at three times the speed of conventional transformer models.\n\nIndustry experts suggest that this paradigm shift will accelerate the deployment of fully autonomous, long-horizon agents capable of analyzing entire codebases or corporate financial archives in real time without reliance on expensive cloud data centers.",
-    "image": "https://picsum.photos/800/600?random=142",
-    "date": "August 15, 2026"
-  },
-  {
-    "title": "Photonic TPU Breakthrough Promises 100x Speedup in Matrix Multiplication",
+    "title": "Photonic Chip Architecture Achieves 100x Energy Efficiency in Neural Training",
     "category": "Hardware",
-    "tags": [
-      "Silicon",
-      "Photonics",
-      "Hardware"
-    ],
-    "content": "A lead semiconductor foundry has demonstrated the first commercial 3D-integrated optical tensor processing unit, executing complex matrix multiplications using pulses of light rather than electrical signals.\n\nBy routing data through microscopic waveguides etched directly into the silicon wafer, the prototype eliminates thermal throttling and drastically reduces power consumption. Benchmark tests reveal a hundredfold increase in throughput per watt compared to top-tier electronic AI accelerators released early this year.\n\nThe implications for hyperscale datacenters are immense. As energy grids face increasing strain from AI workloads, silicon photonics provides a viable path to scale compute capacity while staying within strict environmental power budgets.",
-    "image": "https://picsum.photos/800/600?random=889",
+    "tags": ["Photonics", "Semiconductors", "Green AI"],
+    "content": "In what silicon experts are calling a watershed moment for high-performance computing, light-based computational architectures have officially surpassed traditional electronic silicon in large-scale neural network training. Researchers at the Zurich Microelectronics Institute revealed today their new sub-nanometer photonic tensor core, capable of processing trillion-parameter models at a fraction of the thermal output.\n\nUnlike traditional GPUs that rely on electron flow through copper traces—generating massive heat and resistance—the new photonic processor routes pulses of coherent laser light through microscopic silicon-nitride waveguides. This enables matrix multiplication operations to occur at the speed of light with near-zero latency, circumventing the memory-bandwidth bottleneck that has plagued microchip design for over a decade.\n\nIndustry leaders project that this optical breakthrough will slash the carbon footprint of massive data centers by over 90 percent before the decade ends. Commercial deployment of the photonic accelerator racks is scheduled for early next year, promising to democratize trillion-parameter model development for smaller research institutions.",
+    "image": "https://picsum.photos/800/600?random=101",
     "date": "August 15, 2026"
   },
   {
-    "title": "Autonomous Bipedal Systems Achieve Zero-Shot Adaptability in Unstructured Disasters",
+    "title": "Recursive Reasoning Frameworks Allow LLMs to Solve Complex Topological Proofs",
+    "category": "LLMs",
+    "tags": ["LLMs", "Mathematics", "Reasoning Engines"],
+    "content": "Large Language Models have officially moved beyond statistical pattern matching into true abstract reasoning. A paper published today by AI lab CognitiveDynamics demonstrates a self-correcting inference framework that has successfully resolved three unsolved conjectures in algebraic topology.\n\nThe system utilizes a dynamic, tree-of-thought verification loop that breaks down abstract mathematical premises into formal verification languages like Lean 5. By constantly back-tracking and evaluating alternative logical paths in real time, the model eliminates the hallucination tendencies that previously rendered LLMs unreliable for advanced scientific proofs.\n\nMathematicians worldwide are celebrating the milestone, emphasizing that the system functions not as a replacement for human intellect, but as an interactive collaborative partner capable of synthesizing disparate mathematical literature across centuries in milliseconds.",
+    "image": "https://picsum.photos/800/600?random=342",
+    "date": "August 15, 2026"
+  },
+  {
+    "title": "Soft Kinetic Actuators Revolutionize Bipedal Navigation in Rough Terrain",
     "category": "Robotics",
-    "tags": [
-      "Robotics",
-      "Autonomy",
-      "Embodied AI"
-    ],
-    "content": "Robotics pioneers have deployed a fleet of humanoid rescue systems capable of navigating previously unseen collapse zones with zero prior training on the specific terrain.\n\nThe robots utilize unified Vision-Language-Action (VLA) models running locally on ultra-low-power silicon. This enables real-time physical reasoning, allowing the machines to assess structural integrity, shift rubble dynamically, and stabilize dangerous environments without human intervention.\n\nDuring live trials conducted in simulated disaster zones today, the units successfully extracted payloads and mapped unpredictable indoor hazards faster than human search-and-rescue teams, marking a milestone for embodied artificial intelligence in critical safety applications.",
-    "image": "https://picsum.photos/800/600?random=305",
+    "tags": ["Robotics", "Actuation", "Autonomous Systems"],
+    "content": "Robotic locomotion took a major leap forward today with the unveiling of bio-inspired synthetic muscle bundles by Apex Robotics. Replacing traditional heavy electric motors and noisy hydraulics, these electro-active polymer actuators compress and expand with precise flexibility, mimicking human muscle tissue.\n\nMounted on the company's flagship bipedal platform, the soft actuators allow the robot to adjust its footfall compliance dynamically within microseconds. During demonstrations in the Swiss Alps, the robot navigated loose scree, wet mud, and jagged boulders with fluidity previously unseen in mechanical systems.\n\nBeyond environmental exploration, the reduction in weight and energy consumption provided by these soft actuators doubles the operating lifespan of field units, paving the way for practical applications in emergency search-and-rescue and disaster response.",
+    "image": "https://picsum.photos/800/600?random=89",
     "date": "August 15, 2026"
   },
   {
-    "title": "Real-Time 4D Gaussian Splatting Rewrites Video Rendering in Dynamic Scenes",
+    "title": "Event-Based Neuromorphic Cameras Eliminate Motion Blur in High-Speed Vision Systems",
     "category": "Computer Vision",
-    "tags": [
-      "Computer Vision",
-      "Gaussian Splatting",
-      "Graphics"
-    ],
-    "content": "Computer vision specialists have introduced a dynamic 4D Gaussian Splatting framework that transforms sparse, multi-angle camera feeds into photo-realistic volumetric video at 120 frames per second.\n\nUnlike traditional neural radiance fields (NeRFs), which require lengthy optimization cycles, the new approach updates spatio-temporal representations dynamically. This allows instant view synthesis for live sporting broadcasts, surgical telemetry, and real-time spatial computing applications.\n\nThe technique bridges the long-standing gap between photorealistic rendering and low-latency interaction, enabling ordinary mobile sensors to capture high-fidelity 3D assets on the fly with sub-millimeter precision.",
+    "tags": ["Computer Vision", "Neuromorphic Systems", "Sensors"],
+    "content": "Standard digital camera sensors process images frame-by-frame, creating blind spots during high-speed movement. Today's release of the 'Chronos V' event sensor bypasses frame rates entirely, opting instead to mimic the asynchronous structure of the biological human retina.\n\nEach individual pixel on the sensor operates independently, triggering data output only when a change in light intensity occurs. This results in microsecond temporal resolution while reducing data throughput by 95 percent compared to high-frame-rate cameras. The lack of standard shutter mechanisms completely eliminates motion blur, allowing AI vision algorithms to track objects moving at hypersonic speeds.\n\nAutomotive safety engineers are already integrating these neuromorphic vision arrays into next-generation autonomous vehicles, promising night-time hazard detection speeds that far outpace human reaction times.",
     "image": "https://picsum.photos/800/600?random=512",
     "date": "August 15, 2026"
   },
   {
-    "title": "Global Synthetic Content Mandate Takes Effect: The Era of Cryptographic Watermarking",
+    "title": "Global Accord Established for Sovereign Synthetic Data Frameworks",
     "category": "Policy",
-    "tags": [
-      "Policy",
-      "Watermarking",
-      "AI Ethics"
-    ],
-    "content": "A landmark multi-nation agreement officially went into effect today, requiring all generative AI providers to embed hardware-backed cryptographic signatures into generated text, audio, and visual media.\n\nThe policy enforces metadata integrity at the silicon level, compelling processor manufacturers to sign content output directly during model forward passes. Regulators assert that this framework will curb the proliferation of deepfakes and preserve trust in digital news media without stifling open-source research.\n\nWhile major technology giants have complied by releasing open verification tools, independent developer coalitions express concern over potential computational overhead and the centralized governance of verification keys.",
-    "image": "https://picsum.photos/800/600?random=774",
+    "tags": ["Policy", "Synthetic Data", "AI Regulation"],
+    "content": "Representatives from 42 nations gathered in Geneva today to sign the International Data Sovereignty Treaty, establishing the world's first unified regulatory standard for synthetic data generation and cross-border training sets.\n\nAs public web scraping reaches its legal and practical limits, technology developers have relied heavily on artificially generated data to train frontier models. The new treaty establishes strict cryptographic auditing requirements to ensure synthetic datasets do not accidentally replicate copyrighted materials or private human data through subtle mathematical artifacts.\n\nThe framework also includes clear guidelines for nation-states regarding the open-sourcing of sovereign linguistic datasets, aimed at preventing digital language extinction and ensuring small-population dialects are accurately represented in globally distributed foundational models.",
+    "image": "https://picsum.photos/800/600?random=777",
     "date": "August 15, 2026"
   }
 ];
